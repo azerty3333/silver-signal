@@ -1,4 +1,4 @@
 # silver-signal
 
-Development progress: step 3 of 9.
+Development progress: step 4 of 9.
 Language: c.
